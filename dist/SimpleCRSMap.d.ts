@@ -1,0 +1,27 @@
+import { ImageSourcePropType } from "react-native";
+import type { EditMode, FitBoundsPadding, MarkerItem, SimpleBounds, SimplePoint, ZoneItem } from "./types";
+type Props = {
+    imageUri?: string;
+    imageBase64?: string;
+    imageSource?: ImageSourcePropType;
+    loadingIndicator?: boolean;
+    mapBounds: SimpleBounds;
+    minZoom?: number;
+    maxZoom?: number;
+    initialZoom?: number;
+    initialCenter?: SimplePoint;
+    fitBounds?: SimpleBounds;
+    fitBoundsPadding?: FitBoundsPadding;
+    markers?: MarkerItem[];
+    zones?: ZoneItem[];
+    editMode?: EditMode;
+    editable?: boolean;
+    draftZone?: SimplePoint[];
+    onDraftZoneChange?: (points: SimplePoint[]) => void;
+    onMarkersChange?: (markers: MarkerItem[]) => void;
+    onZonesChange?: (zones: ZoneItem[]) => void;
+    onPressMap?: (point: SimplePoint) => void;
+    style?: object;
+};
+export declare function SimpleCRSMap(props: Props): import("react/jsx-runtime").JSX.Element;
+export {};
